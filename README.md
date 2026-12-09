@@ -4,7 +4,7 @@ Windows playtest downloads.
 
 **Hold the line. Co-op drone defense.**
 
-**[Download Last Hold Launcher](https://github.com/jsgdigital1/last-hold/releases/download/launcher-v1.0.0/Last.Hold.Launcher.exe)**
+**[Download Last Hold Launcher](https://github.com/jsgdigital1/last-hold/releases/download/launcher-v1.1.0/Last.Hold.Launcher.exe)**
 
 1. Save the launcher in a folder of your own on a Windows 10/11 computer (64-bit) and open it.
 2. Choose **Install game**. Once the download finishes, choose **Play**.
@@ -31,9 +31,10 @@ In the game, press **Esc** and choose **Co-op: host or join**. One player hosts 
 their address; the others type it and choose **Join**. Allow the Windows Firewall prompt
 the first time you host.
 
-Over the internet the joiners must be able to reach the host's **UDP port 7777**:
+Over the internet the joiners must be able to reach the host's **UDP port** (7777 by default; the host can change it
+in the co-op panel's PORT box, and joiners then type `address:port`):
 
-- the host forwards UDP 7777 on their router to their PC and shares their public address, or
+- the host forwards that UDP port on their router to their PC and shares their public address, or
 - everyone joins the same virtual network, such as [Tailscale](https://tailscale.com) or
   [ZeroTier](https://www.zerotier.com), and uses the host's address on that network.
 
